@@ -1,0 +1,15 @@
+{
+  "frontend/src/App.tsx": "Main application component that always renders the Dashboard, removing the login requirement and allowing fallback auto-auth mode for owner access.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations with enhanced error handling for anonymous users and graceful fallback for admin status checks.",
+  "frontend/src/components/Header.tsx": "Application header with branding, user profile display, admin/owner badge, auto-auth mode indicator, and login/logout functionality.",
+  "frontend/src/components/Footer.tsx": "Simple footer component with attribution and caffeine.ai link.",
+  "frontend/src/components/ProfileSetupModal.tsx": "Modal dialog for first-time user profile setup requiring name input.",
+  "frontend/src/pages/Dashboard.tsx": "Main dashboard page with tabbed navigation and an alert banner showing owner/admin status when applicable, conditionally rendering admin-only tabs.",
+  "frontend/src/components/OverviewTab.tsx": "Dashboard overview displaying key metrics for participant wallets, DAO wallets, total ICP, Payok, and Gulag tokens (split between participant and DAO holdings), total transactions, and recent transaction list.",
+  "frontend/src/components/WalletsTab.tsx": "Wallet management interface displaying both DAO-level Gulag wallets (Uncirculated, Governance Reserve, Dev Team Allocation) and participant wallets in separate tables with all token balances, including wallet creation dialog for participants.",
+  "frontend/src/components/TransactionsTab.tsx": "Transaction history table with support for ICP, Payok, and Gulag token transfers, including dialog for initiating new token transfers with token type selection.",
+  "frontend/src/components/DistributionTab.tsx": "Dual-token minting distribution interface with tabbed navigation for separate Payok and Gulag distribution forms to participant wallets, with balance preview for selected wallets.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring deep blue/purple theme for both light and dark modes optimized for financial dashboard aesthetics.",
+  "frontend/src/components/AdminTopUpTab.tsx": "Admin-only component for logging and viewing manual canister top-up operations with form for cycle amount, canister ID, and operator notes, plus table displaying all recorded top-ups sorted by timestamp.",
+  "frontend/src/hooks/useActor.ts": "Actor initialization hook that creates backend actor with identity, calls initializeAccessControl on login, and invalidates admin-related queries to ensure fresh admin status detection."
+}
